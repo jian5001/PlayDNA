@@ -1,34 +1,42 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PlayDNA · 나와 닮은 LCK 선수</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:1090px;padding:0 24px 50px;background:#f5f6fa;color:#192237;font:15px/1.65 "Malgun Gothic",sans-serif;word-break:keep-all}
-header,form,.row,nav,.legend{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{padding:23px 0}header strong{font:italic 900 26px Arial;letter-spacing:-1px}em,a{color:#5544db}a{text-decoration:none}small,footer,#status,details{color:#596780;font-size:13px}form,article,nav{background:white;border:1px solid #e3e6ef;border-radius:18px}form{padding:8px 9px 8px 20px}
-input,button,select{font:inherit;border:0;min-width:0;padding:11px;background:white;border-radius:11px;color:inherit}input{flex:1}button,select,summary{cursor:pointer}select{background:#f3f5fa}button{font-weight:bold}#go,button[aria-pressed=true]{background:#5746db;color:white}#go{padding-inline:24px}button:disabled{opacity:.6}#status:empty{display:none}#auth{margin-top:10px}
-#intro{margin:28px 0 14px;flex-wrap:wrap}#type{font-size:23px;letter-spacing:-1px}#player{color:#5746db;font-weight:bold}#examples{display:flex;flex-wrap:wrap;gap:4px}#examples button{font-size:13px;padding:6px 13px;border:1px solid #dedff0}
-section{background:radial-gradient(circle at 80% 55%,#30366d,transparent 47%),#131c35;color:white;border-radius:24px;display:grid;grid-template-columns:1.25fr 1fr;padding:30px 4%;align-items:center;gap:20px}section small{color:#bfc9e4}label.tag{font:bold 12px Arial;color:#69efd3;letter-spacing:2px}h1{font:800 clamp(40px,5vw,62px)/1.1 Arial;letter-spacing:-2px;margin:10px 0}#bio{font-size:16px;color:#e5eafa;margin:18px 0}#insight{border-top:1px solid #ffffff25;padding-top:12px;font-size:14px}#insight b{color:#72e9d3;display:inline-block;min-width:80px}#insight div+div{margin-top:8px}
-svg{width:100%;display:block;max-height:294px}.legend{justify-content:center;color:#eff2ff;font-size:13px;gap:18px}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#69efd3;margin-right:6px}.legend span+span:before{background:#b6a5ff}
+*{box-sizing:border-box}body{margin:auto;max-width:1090px;padding:0 24px 50px;background:#fcfbff;color:#302644;font:15px/1.65 "Malgun Gothic",sans-serif;word-break:keep-all}
+header,form,.row,nav,.legend{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{padding:23px 0}header strong{font:italic 900 26px Arial;letter-spacing:-1px}em,a{color:#693fbd}a{text-decoration:none}small,footer,#status,details{color:#685c7e;font-size:13px}form,article,nav{background:white;border:1px solid #e8dff7;border-radius:18px}form{padding:8px 9px 8px 20px}
+input,button,select{font:inherit;border:0;min-width:0;padding:11px;background:white;border-radius:11px;color:inherit}input{flex:1}button,select,summary{cursor:pointer}select{background:#f5f0ff}button{font-weight:bold}#go,button[aria-pressed=true]{background:#7043c4;color:white}#go{padding-inline:24px}button:disabled{opacity:.6}#status:empty{display:none}#auth{margin-top:10px}
+#intro{margin:28px 0 14px;flex-wrap:wrap}#type{font-size:23px;letter-spacing:-1px}#player{color:#7043c4;font-weight:bold}#examples{display:flex;flex-wrap:wrap;gap:4px}#examples button{font-size:13px;padding:6px 13px;border:1px solid #dedff0}
+section{background:linear-gradient(115deg,#f0e6ff,#f8f5ff);border:1px solid #e6d9fa;color:#332450;border-radius:24px;display:grid;grid-template-columns:1.25fr 1fr;padding:30px 4%;align-items:center;gap:20px}section small{color:#655576}label.tag{font:bold 12px Arial;color:#6631c8;letter-spacing:2px}h1{font:800 clamp(40px,5vw,62px)/1.1 Arial;letter-spacing:-2px;margin:10px 0}#bio{font-size:16px;color:#45375e;margin:18px 0}#insight{border-top:1px solid #b8a0e065;padding-top:12px;font-size:14px}#insight b{color:#683cac;display:inline-block;min-width:80px}#insight div+div{margin-top:8px}
+svg{width:100%;display:block;max-height:294px}.legend{justify-content:center;color:#514465;font-size:13px;gap:18px}.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#6631c8;margin-right:6px}.legend span+span:before{background:#b86cbd}
 nav{margin:12px 0 22px;padding:7px;gap:5px}nav button{flex:1}nav button small{color:inherit;font-weight:normal;margin-left:10px}
-article{padding:24px}h2{margin:0;font-size:21px}.metric{display:grid;grid-template-columns:1.2fr 1fr 1fr 2fr;align-items:center;padding:13px 0;border-bottom:1px solid #edf0f6}.metric span{text-align:right}.rail{margin-left:28px;background:#eef0f7;border-radius:4px;position:relative;height:7px}.rail i{position:absolute;width:3px;height:17px;top:-5px;background:#6247df}.rail div{background:#13b99f;height:100%;border-radius:5px}details,footer,#peers{margin-top:16px}#note{display:block;margin:8px 0 0}#note:empty{display:none}
+article{padding:24px}h2{margin:0;font-size:21px}.metric{display:grid;grid-template-columns:1.2fr 1fr 1fr 2fr;align-items:center;padding:13px 0;border-bottom:1px solid #edf0f6}.metric span{text-align:right}.rail{margin-left:28px;background:#eef0f7;border-radius:4px;position:relative;height:7px}.rail i{position:absolute;width:3px;height:17px;top:-5px;background:#6247df}.rail div{background:#ad88ec;height:100%;border-radius:5px}details,footer,#peers{margin-top:16px}#note{display:block;margin:8px 0 0}#note:empty{display:none}
 @media(max-width:730px){body{padding:0 13px 30px}form{flex-wrap:wrap;padding:8px}#riot{flex-basis:100%}select{flex:1;font-size:13px}section{grid-template-columns:1fr;padding:22px}nav button{font-size:13px;padding:10px 2px}nav button small{display:block;margin:0;font-size:11px}article{padding:15px}.metric{font-size:12px;grid-template-columns:1.4fr 1fr 1fr 1.3fr}.rail{margin-left:12px}#intro{margin-top:18px}#examples button{padding:5px 9px}header small{font-size:11px}}
 [hidden]{display:none!important}
 #manual{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));padding:14px}
 #manual input,textarea{border:1px solid #d7ddeb;border-radius:9px;width:100%;padding:10px;font:inherit;margin-top:5px}
-#manual label{font-size:13px}#manual button,#readStats{background:#5746db;color:white}
-#entry{margin-top:14px}#entry summary{font-weight:bold;color:#5144c5}#entry p{margin:6px 0}textarea{resize:vertical;min-height:70px}
+#manual label{font-size:13px}#manual button,#readStats{background:#7043c4;color:white}
+#entry{margin-top:14px}#entry summary{font-weight:bold;color:#6336a8}#entry p{margin:6px 0}textarea{resize:vertical;min-height:70px}
+body{background:linear-gradient(#f8f4ff,white 480px)}header strong{color:#39255a}header strong:before{content:"✦";font-style:normal;color:#9770dc;margin-right:8px}
+form,nav,article{box-shadow:0 6px 24px #5d409509}button:hover{filter:brightness(.96)}
+#entry{background:white;padding:12px 18px;border:1px solid #e8dff7;border-radius:16px}
+#entry summary{cursor:pointer}#entry[open] summary{margin-bottom:12px}
+#insight b{padding-right:8px}#chart{background:#ffffff80;border-radius:22px;padding:10px}
+#hero{font-size:clamp(22px,3vw,32px);letter-spacing:-1.2px;margin:12px 0 16px}
+#hero span{color:#7951c4}#status{font-size:14px}#paste{display:block;margin:10px 0}
+@media(max-width:600px){#readStats{white-space:nowrap}#entry{padding:12px}#go{padding-inline:14px}}
 </style>
 <header><strong>Play<em>DNA</em></strong><small>KR　 /　 2024 LCK SUMMER</small></header>
-<form id="search"><input id="riot" aria-label="Riot ID" placeholder="게임이름#태그" required maxlength="40"><select id="mode" aria-label="분석 범위"><option>시즌 전체 랭크</option><option>솔로랭크 최근 10경기</option></select><button id="go">분석하기</button></form>
+<h2 id="hero">나와 가장 닮은 <span>LCK 선수</span>는 누구일까?</h2><form id="search"><input id="riot" aria-label="Riot ID" placeholder="게임이름#태그" required maxlength="40"><select id="mode" aria-label="분석 범위"><option>시즌 전체 랭크</option><option>솔로랭크 최근 10경기</option></select><button id="go">분석하기</button></form>
 <div id="auth" hidden><input id="secret" type=password autocomplete=off placeholder="Riot 개발용 API 키"> <a href="https://developer.riotgames.com/" target=_blank>키 발급</a><br><small>로컬 서버에서 Riot 조회에만 사용해요. 키는 저장하지 않아요.</small></div>
-<div id="entry" hidden>
-<small>① 한국 서버 아이디로 OP.GG 플레이 스타일 열기　② 전체 랭크 페이지에서 Ctrl+A, Ctrl+C　③ 여기에 붙여넣고 분석하기</small>
+<details id="entry" hidden><summary>전적 붙여넣기 · 직접 입력</summary>
+<small>① 한국 서버 아이디로 <a href="https://op.gg/ko/lol" target="_blank" rel="noopener">OP.GG</a> 플레이 스타일 열기　② 전체 랭크 페이지에서 Ctrl+A, Ctrl+C　③ 여기에 붙여넣고 분석하기</small>
 <textarea id="paste" aria-label="OP.GG 기록" placeholder="한국어 OP.GG 플레이 스타일 페이지의 내용을 붙여넣으세요. 입력한 기록은 이 브라우저에서만 처리해요."></textarea>
 <div class="row"><small>아이디만으로 자동 조회하려면 <a href="https://github.com/jian5001/PlayDNA#local">로컬 실행 안내</a>를 확인하세요.</small><button id="readStats">기록 분석</button></div>
 <details id="custom"><summary>직접 입력으로 분석하기</summary>
 <p>포지션별 경기 수와 여섯 가지 평균 지표를 적어주세요. 플레이하지 않은 포지션은 0으로 두세요.</p>
-<form id="manual"></form></details></div>
+<form id="manual"></form></details></details>
 <p id="status"  role=status></p>
 
-<div class=row id=intro><div><div id=player></div><strong id=type></strong><div id=sub style="color:#5044bf;font-weight:bold"></div></div><div id=examples aria-label="포지션별 가상 예시"></div></div>
+<div class=row id=intro><div><div id=player></div><strong id=type></strong><div id=sub style="color:#6336a8;font-weight:bold"></div></div><div id=examples aria-label="포지션별 가상 예시"></div></div>
 <section><div><label class=tag id=rank></label><h1 id=pro></h1><small id=meta></small><p id=bio></p><div id=insight></div></div>
 <div><svg viewBox="0 0 360 300" id=chart role=img aria-label="여섯 지표의 백분위 비교"></svg><div class=legend><span>내 기록</span><span id=legend></span></div></div></section>
 <small id=note></small>
@@ -43,6 +51,7 @@ const names=['분당 골드','분당 시야 점수','분당 CS','분당 피해�
 const styles=['골드 수급형','시야 중심형','파밍 집중형','공격형','교전 참여형','화력 중심형']
 const explain=['경기 시간에 비해 골드를 빠르게 모았어요','와드 설치와 제거 등 시야 확보 활동이 두드러졌어요','미니언과 몬스터를 꾸준히 처치해 성장 자원을 확보했어요','상대 챔피언에게 분당 많은 피해를 줬어요','팀이 기록한 킬에 직접 참여한 비율이 높았어요','팀 전체가 상대 챔피언에게 준 피해 중 큰 몫을 담당했어요']
 const fmt=(v,i)=>Number(v.toFixed(i===1?2:1))+(i>3?'%':'')
+const hosted=location.hostname.endsWith('.vercel.app')
 const offline=location.origin!=='http://127.0.0.1:8766'
 const demos=[[410,.85,7.8,620,45,24],[354,1.6,5.7,365,73,16],snap.v,[470,1,9.7,700,63,31],[260,3.2,1.2,160,75,7]]
 function demo(i){
@@ -53,10 +62,10 @@ function demo(i){
 function radar(a,b){
  const pos=(i,r)=>[180+Math.sin(i*Math.PI/3)*r,150-Math.cos(i*Math.PI/3)*r]
  const poly=(arr,c,f,w)=>`<polygon points="${arr.map((v,i)=>pos(i,v*1.12).join(',')).join(' ')}" fill="${f}" stroke="${c}" stroke-width="${w}"/>`
- $('chart').innerHTML=[20,40,60,80,100].map(x=>poly(Array(6).fill(x),'#ffffff35','none',1)).join('')+['골드','시야','CS','피해량','킬 관여','피해 비중'].map((n,i)=>{
+ $('chart').innerHTML=[20,40,60,80,100].map(x=>poly(Array(6).fill(x),'#b8a0e075','none',1)).join('')+['골드','시야','CS','피해량','킬 관여','피해 비중'].map((n,i)=>{
  const [x,y]=pos(i,140),[u,v]=pos(i,112)
- return `<line x1="180" y1="150" x2="${u}" y2="${v}" stroke="#ffffff25"/><text x="${x}" y="${y+5}" fill="#e2e7fc" font-size="13" text-anchor="middle">${n}</text>`
- }).join('')+poly(b,'#b6a5ff','#b6a5ff30',2.6)+poly(a,'#69efd3','#69efd32b',2.6)
+ return `<line x1="180" y1="150" x2="${u}" y2="${v}" stroke="#b8a0e065"/><text x="${x}" y="${y+5}" fill="#4a3967" font-size="13" text-anchor="middle">${n}</text>`
+ }).join('')+poly(b,'#b86cbd','#b86cbd30',2.6)+poly(a,'#6631c8','#6631c82b',2.6)
 }
 function show(id,d,src){
  const [cols,players]=db[d.role],role=roles[d.role]
@@ -100,7 +109,7 @@ function show(id,d,src){
  $('insight').innerHTML=`<div><b>추천 이유</b>두 기록은 ‘${shared}’에서 ${how}. 두 번째로 가까운 항목은 ${names[next]}예요. 여섯 지표의 평균 백분위 차이는 ${g.toFixed(1)}점으로 ${players.length}명 중 ${k+1}위예요.</div><div><b>가장 큰 차이</b>${names[far]} 기준 내 기록은 ${fmt(d.v[far],far)}, 선수 평균은 ${fmt(v[far],far)}예요.</div>`
  $('pros').innerHTML=top.map((p,i)=>`<button aria-pressed="${i===k}" onclick="pick(${i})">${i+1}위　${p.n}<small>${p.g.toFixed(1)}점 차이</small></button>`).join('')
  $('basis').textContent='막대와 그래프는 LCK '+role+' '+cols[0].length+'건 기준 백분위예요. 바깥쪽일수록 높은 값이에요.'
- $('bars').innerHTML='<div class=metric><b>지표</b><span>내 기록</span><span>'+n+'</span><span style="color:#5544db">선수 표시 Ⅰ</span></div>'+s.map((x,i)=>`<div class=metric><b>${names[i]}</b><span>${fmt(d.v[i],i)}</span><span>${fmt(v[i],i)}</span><div class=rail title="나 ${x.toFixed(1)}점 · 선수 ${q[i].toFixed(1)}점"><div style="width:${x}%"></div><i style="left:${q[i]}%"></i></div></div>`+(peers.length>=3?'<small>상대 표본 백분위 '+pct(d.v[i],peers.map(v=>v[i])).toFixed(1)+'</small>':'')).join('')
+ $('bars').innerHTML='<div class=metric><b>지표</b><span>내 기록</span><span>'+n+'</span><span style="color:#693fbd">선수 표시 Ⅰ</span></div>'+s.map((x,i)=>`<div class=metric><b>${names[i]}</b><span>${fmt(d.v[i],i)}</span><span>${fmt(v[i],i)}</span><div class=rail title="나 ${x.toFixed(1)}점 · 선수 ${q[i].toFixed(1)}점"><div style="width:${x}%"></div><i style="left:${q[i]}%"></i></div></div>`+(peers.length>=3?'<small>상대 표본 백분위 '+pct(d.v[i],peers.map(v=>v[i])).toFixed(1)+'</small>':'')).join('')
  radar(s,q)
  }
  window.pick=select
@@ -110,7 +119,8 @@ demo(2)
 if(offline){
  $('entry').hidden=false
  $('mode').hidden=true
- $('go').textContent='OP.GG 열기 ↗'
+ $('go').textContent=hosted?'분석하기':'OP.GG 열기 ↗'
+ $('entry').open=!hosted
  $('secret').disabled=true
  const fields=[...Object.values(roles).map(r=>r+' 경기 수'),...names]
  $('manual').innerHTML=fields.map((n,i)=>'<label>'+n+'<input type="number" required min="0" '+(i<5?'value="0" step="1"':'step="any"')+(i>=9?' max="100"':'')+'></label>').join('')+'<button>입력값 분석</button>'
@@ -153,7 +163,23 @@ e.preventDefault()
 let id=$('riot').value.trim(),live=!!$('mode').selectedIndex,key=$('secret').value.trim(),msg=$('status')
 
 if(!/^[^#]+#[a-zA-Z0-9가-힣]+$/.test(id))return msg.textContent='게임이름#태그 형식으로 입력하세요.'
+if(hosted){
+ $('go').disabled=true
+ msg.textContent='시즌 기록을 불러오는 중이에요.'
+ try{
+   const r=await fetch('/api/season',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id}),signal:AbortSignal.timeout(15000)})
+   if(!r.ok)throw Error()
+   show(id,await r.json(),'시즌 전체 랭크')
+   msg.textContent='조회 완료'
+   $('entry').open=false
+ }catch{
+   msg.textContent='자동 조회에 실패했어요. 아이디를 확인하거나 아래에서 OP.GG 기록을 붙여넣으세요. 결과는 갱신되지 않았어요.'
+   $('entry').open=true
+ }finally{$('go').disabled=false}
+ return
+}
 if(offline){
+ $('entry').open=true
  window.open('https://op.gg/ko/lol/summoners/kr/'+id.split('#').map(x=>encodeURIComponent(x.trim())).join('-')+'/style','_blank','noopener,noreferrer')
  msg.textContent='새 탭에서 전체 랭크 기록을 복사해 위 입력란에 붙여넣으세요.'
  return
