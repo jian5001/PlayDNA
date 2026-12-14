@@ -12,7 +12,7 @@ def season(html):
     assert len(counts)==5 and sum(counts)>0
     i=counts.index(max(counts))
     k,d,a,b,c,e=map(float,re.search(r'킬 관여율 ([\d.]+)% 팀 피해 비중 ([\d.]+)% DPM ([\d.]+) CSM ([\d.]+) GPM ([\d.]+) VSPM ([\d.]+)',t).groups())
-    return dict(note=f'{s} 전체 랭크 {n}경기 · {w}승 · 주 포지션 {counts[i]}경기 · 지표는 모든 포지션 합산',role=roles[i],v=[c,e,b,a,k,d])
+    return dict(counts=dict(zip(roles,counts)),note=f'{s} 전체 랭크 {n}경기 · {w}승 · 주 포지션 {counts[i]}경기 · 지표는 모든 포지션 합산',role=roles[i],v=[c,e,b,a,k,d])
 def recent(name,tag,key):
     def get(path,server='asia'):
         req=Request('https://'+server+'.api.riotgames.com/'+path,headers={'X-Riot-Token':key})
@@ -36,7 +36,7 @@ def recent(name,tag,key):
     if not games:raise ValueError()
     role=max(dict.fromkeys(g[0] for g in games),key=lambda r:sum(g[0]==r for g in games))
     sub=[g for g in games if g[0]==role]
-    out=dict(role=role,note=f'최근 솔로랭크 {len(ids)}경기 중 유효 {len(games)}경기 · 주 포지션 {len(sub)}경기만 분석 · {sum(g[2] for g in sub)}승',v=[sum(col)/len(sub) for col in zip(*(g[1] for g in sub))])
+    out=dict(counts={r:sum(g[0]==r for g in games) for r in roles},role=role,note=f'최근 솔로랭크 {len(ids)}경기 중 유효 {len(games)}경기 · 주 포지션 {len(sub)}경기만 분석 · {sum(g[2] for g in sub)}승',v=[sum(col)/len(sub) for col in zip(*(g[1] for g in sub))])
     def tier(u):
         return next((x['tier'] for x in get('lol/league/v4/entries/by-puuid/'+u,'kr') if x['queueType']=='RANKED_SOLO_5x5'),None)
     try:
