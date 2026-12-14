@@ -64,3 +64,16 @@ python update_season.py LCK_Summer.csv "2024 LCK 서머" 14.18.1
 ```
 
 같은 이름은 갱신하고 다른 이름은 별도 시즌으로 추가합니다. 새 시즌에는 해당 패치와 데이터 출처를 확인하고 웹페이지의 출처도 갱신하세요. 업데이트 후 index.html의 비교 시즌과 추천 결과를 검토하고 GitHub와 Vercel에 다시 배포합니다. 실시간 자동 수집 기능은 없습니다.
+## 2026년 비교 범위
+
+기본값은 2026 통합 179세트입니다. LCK 정규 3~4라운드 98세트, LCK 플레이오프 41세트, 월즈 본선 40세트를 각각 선택할 수도 있습니다. 2024 서머 표본도 유지합니다. 2026년 8월 1일 GEN–DK 1세트는 원본에 없어 제외했습니다. LCK 플레이인은 포함하지 않았습니다.
+
+월즈에서는 LCK 대표팀인 Gen.G, T1, Hanwha Life Esports, Dplus Kia의 선수 기록만 사용합니다. 국적은 사용하지 않습니다. LCK 내전은 한 세트로 세고 양 팀 모두 포함합니다. 해외 팀 선수는 비교 분포, 후보, 챔피언 추천에서 모두 제외합니다. 월즈 단독은 7세트 이상, 나머지는 10세트 이상 출전한 선수를 추천합니다.
+
+2026년은 [Tim Sevenhuysen · Oracle’s Elixir](https://oracleselixir.com/)의 [공개 자료 사본](https://github.com/dbnueve/lm26/tree/main/data)을 사용했습니다. 원자료는 포함하지 않으며 선수별 평균과 선택 빈도, 포지션별 1~99분위 경계를 계산합니다. 팀 킬이 0이면 킬 관여율을 0으로 처리합니다. 2026년 백분위는 근삿값입니다. 사용자 전체 포지션 평균과 프로 대회 포지션 기록은 환경이 달라 실력 순위로 해석하지 마세요.
+
+2026년 집계 재생성에는 Python 3.10 이상에서 아래 명령을 사용하세요. CSV는 2026년 Oracle’s Elixir 원본 형식, champion.json은 Data Dragon 한국어 16.20.1입니다. 시즌별 경기 범위와 검증 조건은 season_2026.py에서 관리합니다.
+
+```sh
+python season_2026.py 2026_LoL_esports_match_data_from_OraclesElixir.csv champion.json
+```

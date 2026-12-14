@@ -5,7 +5,7 @@ from statistics import mean
 from urllib.request import urlopen
 import csv, json, math, re, sys
 
-def build(filename, patch, catalog=None):
+def build(filename, patch, catalog=None, minimum=10):
     if not re.fullmatch(r'\d+\.\d+\.\d+', patch):
         raise ValueError("Expected Data Dragon patch x.y.z")
     url = f'https://ddragon.leagueoflegends.com/cdn/{patch}/data/ko_KR/champion.json'
@@ -36,7 +36,7 @@ def build(filename, patch, catalog=None):
             key=ids[normalize(r['Champion'])]
             labels[key]=data['data'][key]['name']
             picks[name][key]+=1
-        players=[[n,[round(mean(c),3) for c in zip(*v)],len(v)] for n,v in by.items() if len(v)>=10]
+        players=[[n,[round(mean(c),3) for c in zip(*v)],len(v)] for n,v in by.items() if len(v)>=minimum]
         if sum(map(len,by.values()))*5!=len(rows) or len(players)<3:raise ValueError(role)
         db[role]=[list(zip(*sum(by.values(),[]))),players]
         profiles[role]={n:[' / '.join(teams[n]),dict(picks[n].most_common())] for n,_,_ in players}
